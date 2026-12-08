@@ -1,12 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7F52FF&height=200&section=header&text=YT%20Downloader&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Powerful%20YouTube%20Downloader%20for%20Android&descAlignY=58&descColor=ffffff&animation=fadeIn" width="100%"/>
+  <img src="docs/hero.svg" alt="YT Downloader on an Android phone: a search goes through MainViewModel and SearchRepository to yt-dlp, a 1080p download is queued and runs in DownloadService, FFmpeg merges it to mp4 and MediaStore saves it to Downloads/YTDownloader" width="100%">
 </p>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Download+YouTube+Videos+in+4K+%F0%9F%8E%AC;Audio-only+MP3+%2F+M4A+Support+%F0%9F%8E%B5;Smart+Queue+Management+%E2%9A%A1;Background+Downloads+with+Notifications+%F0%9F%94%94;Built+with+Jetpack+Compose+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-</div>
 
 <div align="center">
 
@@ -18,7 +12,7 @@
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
-[⬇️ Download APK](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/issues) • [💡 Request Feature](https://github.com/issues)
+[⬇️ Download APK](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
 
 </div>
 
@@ -53,6 +47,8 @@
 
 ### 🎬 Core Download Features
 
+<p align="center"><img src="docs/quality.svg" alt="Quality selection: 4K, 1080p, Max Bitrate or MP3 becomes exact yt-dlp options and an mp4, mkv or mp3 file" width="100%"></p>
+
 * **Download YouTube videos** in multiple qualities — 4K, 2K, 1080p, 720p, 480p, 360p
 * **Audio-only downloads** — MP3, M4A, Best Audio
 * **Smart quality selection** — AV1 (smallest size), H.264 (most compatible), Max Bitrate
@@ -67,6 +63,8 @@
 * One-tap add any result to the download queue
 
 ### 📋 Download Queue
+
+<p align="center"><img src="docs/queue.svg" alt="Download queue: one item downloads while the others wait, the next starts automatically, and the foreground notification shows speed, ETA and queue count" width="100%"></p>
 
 * Add multiple videos to a queue — downloads happen one after another automatically
 * Live download progress per queue item with circular progress indicator
@@ -129,6 +127,8 @@
 
 ### 🔐 YouTube Login (Bot Detection Fix)
 
+<p align="center"><img src="docs/login.svg" alt="YouTube login: signing in saves youtube_cookies.txt and yt-dlp gets --cookies, fixing the not-a-bot error" width="100%"></p>
+
 * Sign in to YouTube via built-in WebView
 * Fixes "Sign in to confirm you're not a bot" errors on some networks
 * Cookies stored securely on device
@@ -138,8 +138,8 @@
 
 * Choose download save location:
 
+  * Downloads/YTDownloader (default)
   * Movies/YTDownloader
-  * Downloads/YTDownloader
   * Music/YTDownloader
   * DCIM/YTDownloader
 * Cache & temp file manager with size display
@@ -200,7 +200,7 @@ cd Youtube_Video_Downloader_Best_Quality
 ### Build Requirements
 
 * **minSdk**: 24 (Android 7.0)
-* **targetSdk**: 36 (Android 15/16 Preview)
+* **targetSdk**: 36 (Android 16)
 * **ABIs**: `arm64-v8a`, `armeabi-v7a` (Optimized for physical devices)
 
 ---
@@ -335,31 +335,30 @@ app/src/main/java/com/example/youtubedownloader/
 
 ### Video
 
-* MP4 (360p–4K)
-* MKV
-* WebM
+* MP4 (360p–4K, merged by FFmpeg)
+* MKV (Max Bitrate · Largest Size)
 
 ### Audio
 
-* MP3
+* MP3 (converted with FFmpeg)
 * M4A
-* Original format
+* Best audio in its original format
 
 ---
 
 ## ❓ FAQ
 
-**Q: Why bot error?**
-Sign in from Settings
+**Q: I get "Sign in to confirm you're not a bot". What do I do?**
+Open **Settings → YouTube Login** and sign in. The app passes your YouTube cookies to yt-dlp, which fixes this error on most networks.
 
-**Q: Slow download?**
-Depends on network
+**Q: Why is my download slow?**
+Speed depends on your network and on YouTube. The app already downloads 4 fragments at a time, and a stopped download resumes where it left off.
 
-**Q: Where files saved?**
-Movies/YTDownloader
+**Q: Where are files saved?**
+In **Downloads/YTDownloader** by default. You can switch to Movies, Music or DCIM in Settings.
 
-**Q: Shorts supported?**
-Yes
+**Q: Are Shorts supported?**
+Yes. Paste or share a Shorts link like any other video.
 
 ---
 
