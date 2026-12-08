@@ -90,7 +90,7 @@ enum class VideoQuality(
     ),
     SMALLEST(
         "High Quality · Low Size · AV1",
-        "bestvideo[vcodec^=av01]+bestaudio/bestvideo+bestaudio/best"
+        "bestvideo[vcodec^=av01]+bestaudio[ext=m4a]/bestvideo[vcodec^=av01]+bestaudio/bestvideo+bestaudio/best"
     ),
     COMPATIBLE(
         "Most Compatible · H.264",
@@ -918,6 +918,18 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 quality == VideoQuality.BEST -> {
                     addOption("-f", "bestvideo+bestaudio/best")
                     addOption("-S", "res,fps,br")
+                    addOption("--merge-output-format", "mp4")
+                }
+                quality == VideoQuality.SMALLEST -> {
+                    // AV1 only: the highest AV1 stream, any other codec only if the video has no AV1
+                    addOption("-f", quality.formatArg)
+                    addOption("-S", "res,fps,br")
+                    addOption("--merge-output-format", "mp4")
+                }
+                quality == VideoQuality.COMPATIBLE -> {
+                    // H.264 video + AAC audio, which every player and phone can play
+                    addOption("-f", quality.formatArg)
+                    addOption("-S", "vcodec:h264,acodec:aac,res,fps")
                     addOption("--merge-output-format", "mp4")
                 }
                 else -> {
