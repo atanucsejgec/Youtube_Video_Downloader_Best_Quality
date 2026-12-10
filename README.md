@@ -8,7 +8,7 @@
 ![Android](https://img.shields.io/badge/Android-24%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Latest-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-00C87A?style=for-the-badge)
+[![License](https://img.shields.io/badge/License-MIT-00C87A?style=for-the-badge)](LICENSE)
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
@@ -430,13 +430,9 @@ Built with ❤️ for the Android community
 
 ## 📄 License
 
-```text
-MIT License
+This project is released under the [MIT License](LICENSE). Copyright (c) 2025 Atanu Biswas.
 
-Copyright (c) 2025 Atanu Biswas
-
-Permission is hereby granted, free of charge...
-```
+The APK includes [youtubedl-android](https://github.com/JunkFood02/youtubedl-android), licensed under GPL-3.0, so the built app is distributed under GPL-3.0.
 
 ---
 
