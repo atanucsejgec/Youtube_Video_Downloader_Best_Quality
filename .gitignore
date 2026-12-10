@@ -12,3 +12,7 @@
 .externalNativeBuild
 .cxx
 *.apk
+local.properties
+/.idea/deploymentTargetSelector.xml
+*.jks
+*.keystore

@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![YT Downloader Banner](https://img.shields.io/badge/YT%20Downloader-v1.0-00D4FF?style=for-the-badge&logo=youtube&logoColor=white)
+[![Latest release](https://img.shields.io/github/v/release/atanucsejgec/Youtube_Video_Downloader_Best_Quality?style=for-the-badge&logo=youtube&logoColor=white&label=YT%20Downloader&color=00D4FF)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)
 ![Android](https://img.shields.io/badge/Android-24%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Latest-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -12,7 +12,7 @@
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
-[⬇️ Download APK](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
+[⬇️ Download APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
 
 </div>
 
@@ -160,7 +160,10 @@
 
 ### Direct APK Download
 
-👉 **[Download Latest APK](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link)**
+👉 **[Download Latest APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)**
+
+Every release is built and signed by GitHub Actions from this repository's source. On the release page, open
+**Assets** and download `YT-Downloader-vX.Y.Z.apk`. Older versions are on the [Releases](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases) page.
 
 ### Installation Steps
 
@@ -173,6 +176,14 @@
 
 > ⚠️ **Note:** Android may warn about installing apps from unknown sources. This is normal for APKs not from the Play Store. The app is safe and open source.
 
+### Updating
+
+New versions install over the old one and keep your settings and login.
+
+> **Coming from the old Google Drive APK (v1.0)?** Releases from v1.1.0 on are signed with a new key, so Android
+> shows "App not installed" over the old version. Uninstall the old app once, then install the new APK. After that,
+> every update installs normally.
+
 ---
 
 ## 🛠️ Build from Source
@@ -180,7 +191,7 @@
 ### Prerequisites
 
 * Android Studio Ladybug or newer
-* JDK 11+
+* JDK 17+ (the JDK bundled with Android Studio works)
 * Android SDK with API 36
 * Git
 
@@ -196,6 +207,20 @@ cd Youtube_Video_Downloader_Best_Quality
 # Build debug APK
 ./gradlew assembleDebug
 ```
+
+### Publishing a Release
+
+`.github/workflows/release.yml` builds a signed release APK and publishes it as a GitHub Release whenever a
+version tag is pushed:
+
+```bash
+git tag v1.2.0
+git push origin v1.2.0
+```
+
+The version comes from the tag (`v1.2.0` → versionName `1.2.0`, versionCode `10200`). The signing key is kept in
+the repository's Actions secrets (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`,
+`ANDROID_KEY_PASSWORD`) and never in the code.
 
 ### Build Requirements
 
@@ -336,6 +361,8 @@ app/src/main/java/com/example/youtubedownloader/
 ### Video
 
 * MP4 (360p–4K, merged by FFmpeg)
+* MP4 · AV1 (High Quality · Low Size: the highest AV1 stream, often up to 4K)
+* MP4 · H.264 + AAC (Most Compatible: plays on every phone and TV, usually up to 1080p)
 * MKV (Max Bitrate · Largest Size)
 
 ### Audio
@@ -350,6 +377,9 @@ app/src/main/java/com/example/youtubedownloader/
 
 **Q: I get "Sign in to confirm you're not a bot". What do I do?**
 Open **Settings → YouTube Login** and sign in. The app passes your YouTube cookies to yt-dlp, which fixes this error on most networks.
+
+**Q: AV1 or H.264: which one should I pick?**
+**AV1** gives the best picture for the smallest file, but some older phones and TVs can't play it. **H.264** plays everywhere; pick it if an AV1 file won't play.
 
 **Q: Why is my download slow?**
 Speed depends on your network and on YouTube. The app already downloads 4 fragments at a time, and a stopped download resumes where it left off.
@@ -422,7 +452,7 @@ Permission is hereby granted, free of charge...
 
 ⭐ If you find this app useful, please star the repository! ⭐
 
-[⬇️ Download APK](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link)
+[⬇️ Download APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)
 
 </div>
 
