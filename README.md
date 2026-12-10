@@ -12,7 +12,7 @@
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
-<a href="https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest"><img src="docs/download.svg" alt="Download APK" width="170"></a>
+<a href="https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest"><img src="docs/download.svg" alt="Download the Android APK" width="222"></a>
 
 [⬇️ Download APK (GitHub Release)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [📁 Google Drive (v1.0)](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
 
@@ -445,6 +445,8 @@ The APK includes [youtubedl-android](https://github.com/JunkFood02/youtubedl-and
 * FFmpeg
 * Coil
 * Jetpack Compose
+
+<sub>The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).</sub>
 
 ---
 
