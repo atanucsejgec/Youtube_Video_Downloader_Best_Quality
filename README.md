@@ -12,6 +12,8 @@
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
+<a href="https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest"><img src="docs/download.svg" alt="Download APK" width="170"></a>
+
 [⬇️ Download APK (GitHub Release)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [📁 Google Drive (v1.0)](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
 
 </div>
