@@ -12,7 +12,7 @@
 
 **A powerful, beautiful YouTube downloader for Android built with Jetpack Compose**
 
-[⬇️ Download APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
+[⬇️ Download APK (GitHub Release)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [📁 Google Drive (v1.0)](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link) • [🐛 Report Bug](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/issues/new)
 
 </div>
 
@@ -160,14 +160,16 @@
 
 ### Direct APK Download
 
-👉 **[Download Latest APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)**
+👉 **[Download Latest APK (GitHub Release)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)** (recommended)
 
-Every release is built and signed by GitHub Actions from this repository's source. On the release page, open
+📁 **[Google Drive mirror (v1.0, older version)](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link)**
+
+Every GitHub Release is built and signed by GitHub Actions from this repository's source. On the release page, open
 **Assets** and download `YT-Downloader-vX.Y.Z.apk`. Older versions are on the [Releases](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases) page.
 
 ### Installation Steps
 
-1. Download the APK from the link above
+1. Download the APK from one of the links above
 2. On your Android device, go to **Settings → Security**
 3. Enable **"Install from Unknown Sources"** (or allow your browser/file manager when prompted)
 4. Open the downloaded APK file
@@ -452,7 +454,7 @@ Permission is hereby granted, free of charge...
 
 ⭐ If you find this app useful, please star the repository! ⭐
 
-[⬇️ Download APK](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest)
+[⬇️ Download APK (GitHub Release)](https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/releases/latest) • [📁 Google Drive (v1.0)](https://drive.google.com/file/d/13HQLQyJaN9MdxW8BPM3dLOZNOvq-98J3/view?usp=drive_link)
 
 </div>
 
